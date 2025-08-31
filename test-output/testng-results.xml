@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-06T21:26:02 IST" name="Suite" finished-at="2025-08-06T21:26:52 IST" duration-ms="49804">
+    <groups>
+      <group name="regression">
+        <method signature="TC_AccountRegPage.verify_AccountRegPage()[pri:0, instance:testClass.TC_AccountRegPage@4e50c791]" name="verify_AccountRegPage" class="testClass.TC_AccountRegPage"/>
+      </group> <!-- regression -->
+      <group name="sanity">
+        <method signature="TC_loginPage.verify_loginPage()[pri:0, instance:testClass.TC_loginPage@5aebe890]" name="verify_loginPage" class="testClass.TC_loginPage"/>
+      </group> <!-- sanity -->
+      <group name="master">
+        <method signature="TC_AccountRegPage.verify_AccountRegPage()[pri:0, instance:testClass.TC_AccountRegPage@4e50c791]" name="verify_AccountRegPage" class="testClass.TC_AccountRegPage"/>
+        <method signature="TC_loginPage.verify_loginPage()[pri:0, instance:testClass.TC_loginPage@5aebe890]" name="verify_loginPage" class="testClass.TC_loginPage"/>
+      </group> <!-- master -->
+    </groups>
+    <test started-at="2025-08-06T21:26:02 IST" name="Test" finished-at="2025-08-06T21:26:52 IST" duration-ms="49804">
+      <class name="testClass.TC_AccountRegPage">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testClass.TC_AccountRegPage@4e50c791]" started-at="2025-08-06T21:26:02 IST" name="setup" finished-at="2025-08-06T21:26:28 IST" duration-ms="26401" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_AccountRegPage()[pri:0, instance:testClass.TC_AccountRegPage@4e50c791]" started-at="2025-08-06T21:26:28 IST" name="verify_AccountRegPage" finished-at="2025-08-06T21:26:38 IST" duration-ms="9999" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_AccountRegPage -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testClass.TC_AccountRegPage@4e50c791]" started-at="2025-08-06T21:26:38 IST" name="teardown" finished-at="2025-08-06T21:26:39 IST" duration-ms="450" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testClass.TC_AccountRegPage -->
+      <class name="testClass.TC_loginPage">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testClass.TC_loginPage@5aebe890]" started-at="2025-08-06T21:26:39 IST" name="setup" finished-at="2025-08-06T21:26:49 IST" duration-ms="9822" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_loginPage()[pri:0, instance:testClass.TC_loginPage@5aebe890]" started-at="2025-08-06T21:26:49 IST" name="verify_loginPage" finished-at="2025-08-06T21:26:51 IST" duration-ms="2785" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_loginPage -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testClass.TC_loginPage@5aebe890]" started-at="2025-08-06T21:26:51 IST" name="teardown" finished-at="2025-08-06T21:26:52 IST" duration-ms="279" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testClass.TC_loginPage -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

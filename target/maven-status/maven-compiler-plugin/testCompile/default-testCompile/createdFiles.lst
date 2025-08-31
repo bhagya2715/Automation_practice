@@ -1,0 +1,12 @@
+testClass\TC_AccountRegPage.class
+pageObject\MyAccountPage.class
+testBase\BaseClass.class
+pageObject\loginPage.class
+utilities\ExcelUtilities.class
+testClass\TC_loginPage.class
+pageObject\homePage.class
+pageObject\AccountRegPage.class
+utilities\ExtentReportManager.class
+testClass\TC_login_DP.class
+utilities\DataProviders.class
+pageObject\BasePage.class
